@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/">
+        <file>screens/LoginScreen.qml</file>
+        <file>screens/RegisterScreen.qml</file>
+        <file>screens/Home.qml</file>
+        <file>components/MainButton.qml</file>
+        <file>Theme/Colors.qml</file>
+        <file>Theme/Gradients.qml</file>
+        <file>Theme/Typography.qml</file>
+        <file>screens/Images/logo.png</file>
+        <file>Main.qml</file>
+        <file>components/MainTextEdit.qml</file>
+        <file>Horizon-banking-database.db</file>
+        <file>screens/HomeScreen.qml</file>
+        <file>components/MainAccount.qml</file>
+        <file>screens/AccountCreation/AccountCreationS1.qml</file>
+        <file>screens/AccountCreation/AccountCreationS2.qml</file>
+        <file>screens/AccountCreation/AccountCreationS3.qml</file>
+        <file>components/AccountChoices.qml</file>
+        <file>screens/Images/savingsLogo.png</file>
+        <file>screens/AccountDetailScreen.qml</file>
+        <file>screens/TransactionDetailScreen.qml</file>
+        <file>screens/UserSettings.qml</file>
+        <file>screens/AccountSettings.qml</file>
+    </qresource>
+</RCC>
